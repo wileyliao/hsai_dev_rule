@@ -1,0 +1,1 @@
+# hsai_dev_rule
